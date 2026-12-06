@@ -1,0 +1,20 @@
+*.log
+*.rs.bk
+*.swo
+*.swp
+*~
+.classpath
+.DS_Store
+.env
+.env.*
+.fleet/
+.idea/
+.project
+.settings/
+.vscode/
+/*.sh
+target/
+temp/
+
+# Local GUI preferences
+icopack.json

@@ -1,0 +1,17 @@
+[package]
+description = "Rendering and icon-format engine for icopack"
+edition.workspace = true
+license.workspace = true
+name = "icopack-core"
+rust-version.workspace = true
+version.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+gif.workspace = true
+ico.workspace = true
+image-webp.workspace = true
+oxipng.workspace = true
+png.workspace = true
+resvg.workspace = true
+zune-jpeg.workspace = true

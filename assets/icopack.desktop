@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=icopack
+GenericName=Icon Packer
+Comment=Pack one SVG into Windows, macOS, and Linux icons
+Exec=icopack-gui
+Icon=icopack
+Terminal=false
+Categories=Graphics;Utility;
+StartupWMClass=icopack

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="30%" stop-color="#fcd34d"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="128" height="128" rx="26" fill="#000000"/>
+  <g transform="translate(64,64)" fill="url(#goldGrad)" filter="url(#glow)">
+    <circle r="21" fill="#000000"/>
+    <rect x="36" y="-52" width="20" height="24" rx="8" transform="rotate(135 46 -40)"/>
+    <rect x="-56" y="-52" width="20" height="24" rx="8" transform="rotate(45 -46 -40)"/>
+    <rect x="36" y="28" width="20" height="24" rx="8" transform="rotate(45 46 40)"/>
+    <rect x="-56" y="28" width="20" height="24" rx="8" transform="rotate(135 -46 40)"/>
+    <text x="0" y="15" font-family="Arial Black, sans-serif" font-size="50" font-weight="900"
+          fill="url(#goldGrad)" text-anchor="middle">ICO</text>
+  </g>
+</svg>

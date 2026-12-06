@@ -1,0 +1,18 @@
+[package]
+description = "Convert one SVG into Windows, macOS, and Linux icons"
+edition.workspace = true
+license.workspace = true
+name = "icopack-cli"
+rust-version.workspace = true
+version.workspace = true
+
+[[bin]]
+name = "icopack"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+console.workspace = true
+icopack-core = { path = "../icopack-core" }
+indicatif.workspace = true

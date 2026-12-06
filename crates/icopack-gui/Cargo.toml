@@ -1,0 +1,32 @@
+[package]
+description = "GUI for icopack, built on eframe and egui-kit"
+edition.workspace = true
+license.workspace = true
+name = "icopack-gui"
+rust-version.workspace = true
+version.workspace = true
+
+[[bin]]
+name = "icopack-gui"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+eframe.workspace = true
+egui-kit.workspace = true
+egui_extras.workspace = true
+icopack-cli = { path = "../icopack-cli" }
+icopack-core = { path = "../icopack-core" }
+lucide-static-svg.workspace = true
+rfd.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[build-dependencies]
+winresource = { version = "0.1.34", default-features = false }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+raw-window-handle.workspace = true
+winit = { version = "0.30.13", default-features = false }
+x11rb.workspace = true
